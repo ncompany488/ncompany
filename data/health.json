@@ -1,0 +1,44 @@
+{
+ "sources": {
+  "arca": {
+   "fail_streak": 0,
+   "zero_streak": 0,
+   "state": "blocked"
+  },
+  "clien": {
+   "fail_streak": 0,
+   "zero_streak": 0,
+   "state": "ok"
+  },
+  "dealbada": {
+   "fail_streak": 0,
+   "zero_streak": 0,
+   "state": "ok",
+   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.dealbada.com', port=443): Read timed out."
+  },
+  "dealnews": {
+   "fail_streak": 0,
+   "zero_streak": 0,
+   "state": "ok"
+  },
+  "ppomppu": {
+   "fail_streak": 0,
+   "zero_streak": 0,
+   "state": "ok"
+  },
+  "ppomppu_global": {
+   "fail_streak": 0,
+   "zero_streak": 0,
+   "state": "ok"
+  },
+  "ruliweb": {
+   "fail_streak": 0,
+   "zero_streak": 0,
+   "state": "blocked"
+  }
+ },
+ "total_count": 190,
+ "run_at": "2026-12-27T01:45:25+09:00",
+ "updated_at": "2026-12-26T16:45:42+00:00",
+ "total_zero_streak": 0
+}
